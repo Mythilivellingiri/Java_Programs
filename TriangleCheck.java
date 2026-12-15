@@ -1,5 +1,5 @@
 package hi.java;
-import java.util.Scanner;
+import java.util.*;
 
 public class TriangleCheck {
     public static void main(String[] args) {
