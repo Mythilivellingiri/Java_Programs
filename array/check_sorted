@@ -1,0 +1,31 @@
+package array;
+
+public class to_check_array_is_sorted {
+
+	public static void main(String[] args) {
+		int arr[]= {1,2,3,4,5,3};
+		int n=arr.length;
+		boolean sorted = true;
+		for(int i=0;i<n;i++) {
+			for(int j=0;j<n-1;j++) {
+				if(arr[j]>arr[j+1]) {
+					sorted=false;
+					break;
+				}
+				
+			}
+		}
+		System.out.println("ARRAY ");
+		for(int i=0;i<n;i++) {
+			System.out.print(arr[i]+" ");
+		}
+		System.out.println();
+		if(sorted) {
+			System.out.println("The array is sorted");
+		}
+		else {
+			System.out.println("The array is not sorted");
+		}
+
+	}
+}
