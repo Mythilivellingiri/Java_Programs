@@ -1,0 +1,19 @@
+package array;
+
+public class sec_minimum {
+	public static void main(String[] arg) {
+		int arr[]= {30,50,60,40,20};
+		int min=arr[0];
+		int sec=arr[0];
+		for(int i=1;i<arr.length;i++) {
+			if(min>arr[i]) {
+				sec=min;
+				min=arr[i];
+					
+			}
+			
+		}
+		System.out.println("Second minimum Value : "+sec);
+	}
+
+}
